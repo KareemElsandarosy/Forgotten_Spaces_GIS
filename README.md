@@ -227,4 +227,4 @@ npm run build
 ## Documentation
 
 - **Arabic Installation Guide:** [docs/INSTALLATION_AR.md](docs/INSTALLATION_AR.md)
-- **Arabic Complete Guide & GIS Analysis Map:** [docs/PROJECT_GUIDE_AR.md](docs/PROJECT_GUIDE_AR.md) · [docs/PROJECT_GUIDE_AR.pdf](docs/PROJECT_GUIDE_AR.pdf)
+- **Arabic Complete Guide & GIS Analysis Map:** [docs/PROJECT_GUIDE_AR.md](docs/PROJECT_GUIDE_AR.md)
